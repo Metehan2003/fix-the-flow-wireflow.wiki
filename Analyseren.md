@@ -1,3 +1,11 @@
+De gebruiker van mijn opdracht:
+
+- De eindgebruiker van mijn opdracht is de opdrachtgever en de stakeholders
+
+Wat wilt de gebruiker:
+
+- De gebruiker wilt een overzicht kunnen van hoe milieuvriendelijk het bedrijf is.
+
 DOD's:
 
 Deze opdracht is done als:
