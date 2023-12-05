@@ -2,7 +2,7 @@ De gebruiker van mijn opdracht:
 
 - De eindgebruiker van mijn opdracht is de opdrachtgever en de stakeholders
 
-Wat wilt de gebruiker:
+Wat wilt de gebruiker (user goal):
 
 - De gebruiker wilt een overzicht kunnen zien van hoe milieuvriendelijk het bedrijf is.
 
