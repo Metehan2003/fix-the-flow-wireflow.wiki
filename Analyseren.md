@@ -9,6 +9,8 @@ Wat wilt de gebruiker (user goal):
 Userstory van interactie element: 
 
 - Als bedrijf wil ik door middel van buttons informatie kunnen zien over de mileuvriendelijkheid van het bedrijf.
+
+
 DOD's:
 
 Deze opdracht is done als:
