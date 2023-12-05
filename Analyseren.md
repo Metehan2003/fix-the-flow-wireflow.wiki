@@ -4,7 +4,7 @@ De gebruiker van mijn opdracht:
 
 Wat wilt de gebruiker:
 
-- De gebruiker wilt een overzicht kunnen van hoe milieuvriendelijk het bedrijf is.
+- De gebruiker wilt een overzicht kunnen zien van hoe milieuvriendelijk het bedrijf is.
 
 DOD's:
 
