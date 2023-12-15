@@ -8,7 +8,7 @@ Wat wilt de gebruiker (user goal):
 
 Userstory van interactie element: 
 
-- Als bedrijf wil ik door middel van buttons informatie kunnen zien over de mileuvriendelijkheid van het bedrijf.
+- Als bedrijf wil ik informatie kunnen zien over de mileuvriendelijkheid van het bedrijf.
 
 Aanpak
 - Laat de wireflow aan een tweedejaars zien en spreek de interactie door.
